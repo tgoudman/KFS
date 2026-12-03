@@ -1,0 +1,9 @@
+# Object and binary file
+*.o
+kernel.bin
+
+# FIle iso
+*.iso
+
+# Fichiers copiés dans l'arborescence ISO
+iso/boot/kernel.bin
