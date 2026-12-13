@@ -1,9 +1,4 @@
-# Object and binary file
 *.o
-kernel.bin
-
-# FIle iso
+*.bin
 *.iso
-
-# Fichiers copiés dans l'arborescence ISO
 iso/boot/kernel.bin
