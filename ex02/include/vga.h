@@ -17,5 +17,8 @@
     void vga_setcolor(enum vga_color fg, enum vga_color bg);
     void vga_putchar(char c);
     void vga_puts(const char *s);
+    void vga_cursor_enable(u8 start, u8 end);
+    void vga_cursor_update(void);
+    void vga_cursor_disable(void);
 
 #endif
