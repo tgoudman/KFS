@@ -2,7 +2,9 @@
 #define SHELL_H
 
 #include "types.h"
+#include "printk.h"
+#include "keyboard.h"
 
-void	shell_welcome(void);
+int	shell_readline(char *, size_t);
 
 #endif
