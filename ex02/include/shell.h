@@ -5,6 +5,6 @@
 #include "printk.h"
 #include "keyboard.h"
 
-int	shell_readline(char *, size_t);
+void    shell_run(void);
 
 #endif

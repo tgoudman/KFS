@@ -1,4 +1,9 @@
 #include "shell.h"
+#include "vga.h"
+
+#define MAX_LINE_LEN   128
+#define MAX_ARGS       16
+
 
 int	shell_readline(char *buf, size_t max_len)
 {
@@ -51,5 +56,16 @@ int	shell_readline(char *buf, size_t max_len)
 				vga_putchar(c);
 			}
 		}
+	}
+}
+
+void	shell_run(void)
+{
+	char	line[MAX_LINE_LEN];
+	char	*argv[MAX_ARGS];
+	while(1)
+	{
+		if (shell_readline(line, sizeof(line)) <= 0)
+			continue ;
 	}
 }
